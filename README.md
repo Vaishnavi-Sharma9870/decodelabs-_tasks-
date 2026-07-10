@@ -1,2 +1,2 @@
-# decodelabs-_tasks-
+# decodelabs_tasks-
 Decode Labs Internship tasks showcasing chatbot design, ML pipeline initialization, and AI recommendation system.
